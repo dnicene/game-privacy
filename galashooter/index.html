@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Политика конфиденциальности мобильной игры GalaShooter (com.galashooter.game)."
+    />
+    <title>Политика конфиденциальности — GalaShooter</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <img
+          class="logo"
+          src="./assets/logo-ru.webp"
+          width="1023"
+          height="478"
+          alt="GalaShooter"
+        />
+        <nav class="lang" aria-label="Язык">
+          <span class="active" aria-current="page">RU</span>
+          <a href="./en.html" hreflang="en" lang="en">EN</a>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Политика конфиденциальности</h1>
+        <p class="meta">
+          GalaShooter · <code>com.galashooter.game</code> · Android / RuStore · версия
+          1.2.0 · обновлено 2026-12-04
+        </p>
+
+        <p class="draft-note">
+          Публичный адрес:
+          <a href="https://dnicene.github.io/game-privacy/galashooter/"
+            >https://dnicene.github.io/game-privacy/galashooter/</a
+          >. Страница не использует cookies, аналитику и сторонние скрипты.
+        </p>
+
+        <article>
+          <section id="operator">
+            <h2>1. Оператор</h2>
+            <p>Оператор персональных данных:</p>
+            <ul>
+              <li>
+                <strong>Одиноков Александр Владимирович</strong>;
+              </li>
+              <li>
+                статус: физическое лицо, применяющее специальный налоговый режим
+                <strong>НПД</strong> (самозанятый);
+              </li>
+              <li>
+                контактный e-mail:
+                <a href="mailto:dnwork80@gmail.com">dnwork80@gmail.com</a>;
+              </li>
+              <li>приложение: GalaShooter, package ID: <code>com.galashooter.game</code>.</li>
+            </ul>
+            <p>
+              <strong>ИНН</strong> в Политике не публикуется: для оператора — физического
+              лица (не ИП) его указание не является безусловно обязательным; решение о
+              раскрытии остаётся за разработчиком.
+            </p>
+            <p>
+              <strong>Почтовый адрес / место жительства</strong> не указан — сведения не
+              предоставлены. При необходимости формальной идентификации оператора-физического
+              лица адрес может быть добавлен позже.
+            </p>
+          </section>
+
+          <section id="data">
+            <h2>2. Какие данные обрабатываются</h2>
+            <h3>2.1. Локально приложением</h3>
+            <ul>
+              <li>
+                прогресс и настройки в <code>localStorage</code>:
+                <code>galashooter.save.v1</code>;
+              </li>
+              <li>
+                флаги согласия:
+                <code>galashooter.privacy.consentDecided</code> /
+                <code>galashooter.privacy.adsConsent</code>;
+              </li>
+              <li>флаг interstitial: <code>galashooter.ads.fs.unlocked</code>.</li>
+            </ul>
+            <p>
+              Эти данные не передаются на сервер разработчика (сервер в текущей сборке не
+              используется).
+            </p>
+            <h3>2.2. Yandex Mobile Ads SDK</h3>
+            <p>
+              Используется <strong>Yandex Mobile Ads SDK 8.7.1</strong>. При загрузке и
+              показе рекламы SDK может обрабатывать технические данные (устройство, сеть,
+              приложение, события показа/клика, а также <strong>AD_ID / GAID</strong>, если
+              доступен в ОС) в объёме SDK и политик Яндекса.
+            </p>
+            <ul>
+              <li>
+                <strong>Согласие на персонализацию дано</strong>
+                (<code>setUserConsent(true)</code>): возможна персонализированная реклама.
+              </li>
+              <li>
+                <strong>Отказ</strong> (<code>setUserConsent(false)</code>):
+                персонализация не включается; <strong>неперсонализированная</strong> реклама
+                (rewarded / interstitial) может показываться; технические данные доставки
+                рекламы могут обрабатываться SDK. Отказ <strong>не блокирует</strong> игру.
+              </li>
+            </ul>
+            <p>
+              Не запрашиваются: контакты, камера, микрофон, геолокация, файлы. Аккаунтов нет.
+              Разрешение манифеста: <code>INTERNET</code>. <code>AD_ID</code> — из
+              зависимостей SDK.
+            </p>
+          </section>
+
+          <section id="purposes">
+            <h2>3. Цели обработки</h2>
+            <ul>
+              <li>работа игры и локальное сохранение прогресса;</li>
+              <li>показ рекламы (rewarded / interstitial) через Yandex Mobile Ads SDK;</li>
+              <li>учёт выбора пользователя по персонализации;</li>
+              <li>
+                рассмотрение обращений на
+                <a href="mailto:dnwork80@gmail.com">dnwork80@gmail.com</a>.
+              </li>
+            </ul>
+          </section>
+
+          <section id="yandex">
+            <h2>4. Yandex Mobile Ads SDK</h2>
+            <ul>
+              <li>
+                <a
+                  href="https://ads.yandex.com/helpcenter/ru/dev/android/quick-start"
+                  rel="noopener noreferrer"
+                  >Быстрый старт</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://ads.yandex.com/helpcenter/ru/dev/android/gdpr"
+                  rel="noopener noreferrer"
+                  >GDPR / согласие</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://ads.yandex.com/helpcenter/ru/dev/android/coppa"
+                  rel="noopener noreferrer"
+                  >COPPA / возраст</a
+                >
+              </li>
+              <li>
+                <a href="https://yandex.ru/legal/confidential/ru/" rel="noopener noreferrer"
+                  >Политика Яндекса</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://yandex.com/legal/international_ads_privacy_policy/en/"
+                  rel="noopener noreferrer"
+                  >Yandex Ads Privacy Policy (EN)</a
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section id="ad-id">
+            <h2>5. Рекламные идентификаторы</h2>
+            <p>
+              Рекламный ID может использоваться для более релевантной рекламы при согласии на
+              персонализацию. Ограничение/сброс — в настройках Android. При отказе
+              персонализированный режим SDK приложением не включается.
+            </p>
+          </section>
+
+          <section id="local">
+            <h2>6. Локальные сохранения</h2>
+            <p>
+              См. п. 2.1. Данные хранятся на устройстве до удаления приложения или очистки
+              данных.
+            </p>
+          </section>
+
+          <section id="third-parties">
+            <h2>7. Передача третьим лицам</h2>
+            <p>
+              При рекламе данные SDK могут передаваться ООО «ЯНДЕКС» и/или партнёрам сети.
+              Иных аналитических или платёжных SDK нет. Письма на
+              <a href="mailto:dnwork80@gmail.com">dnwork80@gmail.com</a> обрабатывает
+              оператор только для ответа на обращение.
+            </p>
+          </section>
+
+          <section id="consent">
+            <h2>8. Управление согласием</h2>
+            <p>
+              При первом запуске Android-версии запрашивается согласие на персонализацию.
+              Отказ не блокирует игру. Изменить выбор можно в настройках главного меню
+              (иконка слева).
+            </p>
+            <p>
+              Предварительный рейтинг RuStore: <strong>6+</strong>. Для 0+/6+ запрещена
+              поведенческая реклама. Безопасная конфигурация (принудительно
+              <code>setUserConsent(false)</code> при сохранении rewarded/interstitial)
+              предложена отдельно и <strong>не применена в коде без согласования</strong>.
+            </p>
+          </section>
+
+          <section id="rights">
+            <h2>9. Права пользователя и порядок обращений</h2>
+            <p>
+              По 152-ФЗ пользователь может запросить сведения об обработке, уточнение,
+              блокирование или удаление данных у оператора, а также отозвать согласие на
+              персонализацию в приложении.
+            </p>
+            <ol>
+              <li>
+                Написать на
+                <a href="mailto:dnwork80@gmail.com">dnwork80@gmail.com</a>.
+              </li>
+              <li>
+                Указать «GalaShooter», суть запроса, желательно package ID
+                <code>com.galashooter.game</code> и сведения, связывающие обращение с
+                использованием приложения.
+              </li>
+              <li>
+                Ответ — в срок по закону: как правило,
+                <strong>10 рабочих дней</strong> с получения запроса (ст. 14, 20 152-ФЗ);
+                продление не более чем на <strong>5 рабочих дней</strong> с мотивированным
+                уведомлением.
+              </li>
+            </ol>
+            <p>
+              Локальные данные можно удалить, очистив данные приложения. Сроки хранения у
+              рекламной сети — по политике Яндекса.
+            </p>
+          </section>
+
+          <section id="children">
+            <h2>10. Несовершеннолетние и возрастной рейтинг</h2>
+            <p>
+              Предварительный ориентир: <strong>6+</strong>. При 0+/6+ поведенческая реклама
+              запрещена RuStore. Сейчас в сборке
+              <code>YandexAds.setAgeRestricted(false)</code>. Приложение не собирает данные
+              детей для профилирования. Законные представители пишут на тот же e-mail.
+            </p>
+          </section>
+
+          <section id="retention">
+            <h2>11. Сроки хранения</h2>
+            <ul>
+              <li>локальные данные — до удаления приложения / очистки данных;</li>
+              <li>обращения по e-mail — на срок рассмотрения запроса;</li>
+              <li>данные Yandex Ads — по политике Яндекса.</li>
+            </ul>
+          </section>
+
+          <section id="updates">
+            <h2>12. Изменения политики</h2>
+            <p>
+              Актуальная версия:
+              <a href="https://dnicene.github.io/game-privacy/galashooter/"
+                >https://dnicene.github.io/game-privacy/galashooter/</a
+              >
+              · EN:
+              <a href="https://dnicene.github.io/game-privacy/galashooter/en.html"
+                >…/en.html</a
+              >.
+            </p>
+          </section>
+        </article>
+      </main>
+
+      <footer>
+        Контакт оператора:
+        <a href="mailto:dnwork80@gmail.com">dnwork80@gmail.com</a>. Без cookies и
+        аналитики.
+      </footer>
+    </div>
+  </body>
+</html>
