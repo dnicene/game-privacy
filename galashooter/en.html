@@ -29,7 +29,7 @@
       <main>
         <h1>Privacy Policy</h1>
         <p class="meta">
-          GalaShooter · <code>com.galashooter.game</code> · Android / RuStore · version
+          GalaShooter · <code>com.galashooter.game</code> · Android / RuStore · 6+ · version
           1.2.0 · updated 2026-12-04
         </p>
 
@@ -75,32 +75,25 @@
             <ul>
               <li>progress/settings in <code>localStorage</code>: <code>galashooter.save.v1</code>;</li>
               <li>
-                consent flags:
-                <code>galashooter.privacy.consentDecided</code> /
-                <code>galashooter.privacy.adsConsent</code>;
+                ads-notice flag: <code>galashooter.privacy.consentDecided</code>
+                (personalization is never enabled);
               </li>
               <li>interstitial flag: <code>galashooter.ads.fs.unlocked</code>.</li>
             </ul>
             <p>Not uploaded to a developer server (none in this build).</p>
             <h3>2.2. Yandex Mobile Ads SDK</h3>
             <p>
-              Embeds <strong>Yandex Mobile Ads SDK 8.7.1</strong>. When loading/showing ads
-              the SDK may process technical data (device, network, app, impression/click
-              events, and <strong>AD_ID / GAID</strong> if available) as defined by the SDK
-              and Yandex policies.
+              Embeds <strong>Yandex Mobile Ads SDK 8.7.1</strong>. For age rating
+              <strong>6+</strong> only <strong>non-personalized</strong> ads are shown. The
+              SDK may process technical delivery data (device, network, app, impression/click
+              events) as defined by the SDK and Yandex policies.
             </p>
-            <ul>
-              <li>
-                <strong>Consent granted</strong> (<code>setUserConsent(true)</code>):
-                personalized ads may be used.
-              </li>
-              <li>
-                <strong>Declined</strong> (<code>setUserConsent(false)</code>):
-                personalization is not enabled; <strong>non-personalized</strong> rewarded /
-                interstitial ads may still show; technical delivery data may still be
-                processed. Declining <strong>does not block</strong> the game.
-              </li>
-            </ul>
+            <p>
+              On every launch before SDK init the app forces
+              <code>setUserConsent(false)</code>, <code>setAgeRestricted(true)</code>,
+              <code>setLocationTracking(false)</code>. Users cannot enable personalization.
+              Rewarded / interstitial ads may still show.
+            </p>
             <p>
               No contacts, camera, mic, location, or files. No accounts. Manifest:
               <code>INTERNET</code>. <code>AD_ID</code> from the SDK.
@@ -111,8 +104,7 @@
             <h2>3. Purposes</h2>
             <ul>
               <li>running the game and local saves;</li>
-              <li>rewarded / interstitial ads via Yandex Mobile Ads SDK;</li>
-              <li>recording personalization choice;</li>
+              <li>non-personalized rewarded / interstitial ads via Yandex Mobile Ads SDK;</li>
               <li>
                 handling e-mails to
                 <a href="mailto:dnwork80@gmail.com">dnwork80@gmail.com</a>.
@@ -162,9 +154,8 @@
           <section id="ad-id">
             <h2>5. Advertising IDs</h2>
             <p>
-              May be used for more relevant ads when personalization consent is granted.
-              Reset/limit in Android settings. If declined, personalized-consent mode is not
-              enabled by the app.
+              The AD_ID permission may be merged from the SDK. For age rating 6+ the app does
+              not enable personalization or behavioural targeting.
             </p>
           </section>
 
@@ -184,16 +175,15 @@
           </section>
 
           <section id="consent">
-            <h2>8. Consent management</h2>
+            <h2>8. Ads notice</h2>
             <p>
-              First Android launch asks for personalization consent. Declining does not block
-              the game. Change or withdraw via Privacy settings (main menu, left icon).
+              First Android launch shows an informational ads notice. Personalization cannot
+              be enabled. The policy is available from the notice and from main-menu Privacy
+              settings (left icon).
             </p>
             <p>
-              Preliminary RuStore rating: <strong>6+</strong>. Behavioural ads are forbidden
-              for 0+/6+. A safe config (always <code>setUserConsent(false)</code>, keep
-              rewarded/interstitial) is proposed separately and
-              <strong>not applied in code without approval</strong>.
+              RuStore age rating: <strong>6+</strong>. Behavioural ads are disabled to meet
+              RuStore rules for 0+/6+.
             </p>
           </section>
 
@@ -201,7 +191,7 @@
             <h2>9. User rights and contact</h2>
             <p>
               Under 152-FZ (where applicable) users may request access, rectification,
-              restriction, deletion, and may withdraw personalization consent in the app.
+              restriction, or deletion of data processed by the controller.
             </p>
             <ol>
               <li>
@@ -224,10 +214,10 @@
           <section id="children">
             <h2>10. Children and age rating</h2>
             <p>
-              Preliminary rating: <strong>6+</strong>. Behavioural ads forbidden for 0+/6+.
-              Current build: <code>YandexAds.setAgeRestricted(false)</code>. Not designed to
-              collect children’s data for profiling. Legal representatives use the same
-              e-mail.
+              RuStore rating: <strong>6+</strong>.
+              <code>YandexAds.setAgeRestricted(true)</code> is enabled; personalization and
+              location tracking are off. Not designed to profile children. Legal
+              representatives use the same e-mail.
             </p>
           </section>
 
