@@ -54,9 +54,8 @@ a:focus-visible {
 
 .top {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
   gap: 1rem;
   margin-bottom: 1.75rem;
   padding-bottom: 1.25rem;
@@ -65,12 +64,13 @@ a:focus-visible {
 
 .logo {
   display: block;
-  width: min(100%, 320px);
+  width: min(100%, 280px);
   height: auto;
 }
 
 .lang {
   display: inline-flex;
+  align-self: flex-end;
   gap: 0.35rem;
   padding: 0.25rem;
   border: 1px solid var(--line);
@@ -214,18 +214,10 @@ footer {
   }
 
   .logo {
-    width: min(100%, 240px);
+    width: min(100%, 220px);
   }
 
   body {
     font-size: 1rem;
   }
-}
-
-.brand {
-  margin: 0;
-  font-size: 1.15rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  color: var(--accent);
 }
